@@ -1,6 +1,6 @@
 """
 NBA Player Performance Decline Prediction
-Module 1.9 Project — IDS / Business Analytics
+Sports Analytics Project for Kaplan
 """
 
 import numpy as np
